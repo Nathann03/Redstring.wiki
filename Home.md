@@ -9,9 +9,9 @@ This is the official user documentation for Redstring: AI-Powered 2D Detective G
 
 Quick Links
 * [Installation Guide](https://github.com/Nathann03/Redstring/wiki/Installation-Guide)
-* [Getting Started](url)
-* [Game Controls](url)
-* [Frequently Asked Questions](url)
+* [Getting Started](https://github.com/Nathann03/Redstring/wiki/Getting-Started)
+* [Game Controls](https://github.com/Nathann03/Redstring/wiki/Game-Controls)
+* [Frequently Asked Questions](https://github.com/Nathann03/Redstring/wiki/FAQ)
 
 
 
