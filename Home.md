@@ -1,8 +1,20 @@
-Welcome to the official user documentation for Redstring: AI-Powered 2D Detective Game.
+# Welcome!
 
-Redstring is an interactive detective game where you solve a murder mystery by investigating scenes and interrogating AI-driven characters. Unlike traditional dialogue trees, characters respond dynamically using natural language.
+This is the official user documentation for Redstring: AI-Powered 2D Detective Game.
 
-This guide will help you:
--Install and run the game
--Understand gameplay mechanics
--Use the AI interrogation system
+**Redstring** is an interactive detective game where you solve a murder mystery by investigating scenes and interrogating AI-driven characters. Unlike traditional dialogue trees, characters respond dynamically using natural language.
+
+
+***
+
+Quick Links
+* [Installation Guide](url)
+* [Getting Started](url)
+* [Game Controls](url)
+* [Frequently Asked Questions](url)
+
+
+
+
+
+
